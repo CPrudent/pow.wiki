@@ -46,19 +46,19 @@ erDiagram
     string code_district_parent FK
     string code_district_global_parent FK
     string code_department_parent FK
-    string code_epci_parent FK
+    string code_epci_parent FK "set of districts, knew as EPCI"
     string code_region_parent FK
-    string code_subcountry_overseas_parent FK
+    string code_subcountry_overseas_parent FK "metropolitan & oversea zones"
     string code_country_parent FK
-    string code_zipcode_parent FK
-    string code_ppdc_parent FK
-    string code_dex_parent FK
-    string[] code_adjoining
+    string code_zipcode_parent FK "postal code"
+    string code_ppdc_parent FK "delivery utility, knew as PPDC/PDC"
+    string code_dex_parent FK "postal region"
+    string[] code_adjoining "list of adjoining territories"
   }
   REFERENCE {
     int id PK
     int id_address FK
     string source
-    string id_source
+    string id_source "to store ID of the source, CEA for RAN"
   }
 ```
