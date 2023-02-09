@@ -5,6 +5,7 @@ title: DB model
 erDiagram
   ADDRESS ||--o{ TERRITORY : belongsTo
   ADDRESS }|--o{ REFERENCE : match
+  ADDRESS }o--o{ XY : owns
   ADDRESS |o--o{ STREET : contains
   ADDRESS |o--o{ HOUSENUMBER : contains
   ADDRESS |o--o{ COMPLEMENT : contains
@@ -15,6 +16,14 @@ erDiagram
     int id_street FK
     int id_housenumber FK
     int id_complement FK
+  }
+  XY {
+    int id PK
+    int id_address FK
+    string kind "kind of, as INSPIRE"
+    string source
+    geometry shape_native
+    geometry shape_world "transformed as SRID-4326"
   }
   STREET {
     int id PK
@@ -41,7 +50,7 @@ erDiagram
     float altitude_max
     float area
     geometry shape_native
-    geometry shape_simplify
+    geometry shape_world "simplified and transformed as SRID-4326"
     hstore properties "collection of key/value"
     string code_district_parent FK
     string code_district_global_parent FK
