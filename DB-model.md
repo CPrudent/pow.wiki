@@ -42,6 +42,7 @@ erDiagram
   }
   TERRITORY {
     int id PK
+    string country "code ISO-3166, like FR for France"
     string level
     string code
     string name
@@ -71,3 +72,11 @@ erDiagram
     string id_source "to store ID of the source, CEA for RAN"
   }
 ```
+**address** and **territory** are the main tables
+* the first one aims to be the reference of all addresses of the country, with composed elements as street, housenumber, ... and geolocalization (XY)
+* the last one inventories all the cuttings (administrative, postal) of the country, like district, department, zipcode, ...
+
+definition of _address_
+
+definition of _territory_
+
