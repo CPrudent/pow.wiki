@@ -22,8 +22,7 @@ erDiagram
     int id_address FK
     string kind "kind of, as INSPIRE"
     string source
-    geometry shape_native
-    geometry shape_world "transformed as WGS84 (SRID-4326)"
+    geometry geom
   }
   STREET {
     int id PK
@@ -50,20 +49,20 @@ erDiagram
     float altitude_min
     float altitude_max
     float area
-    geometry shape_native
-    geometry shape_world "simplified and transformed as WGS84 (SRID-4326)"
+    geometry geom_native
+    geometry geom_world "simplified and transformed as WGS84 (SRID-4326)"
     hstore properties "collection of key/value"
     string code_district_parent FK
     string code_district_global_parent FK
     string code_department_parent FK
-    string code_epci_parent FK "set of districts, knew as EPCI"
+    string code_epci_parent FK "set of districts, well-known as EPCI"
     string code_region_parent FK
     string code_subcountry_overseas_parent FK "metropolitan & oversea zones"
     string code_country_parent FK
     string code_zipcode_parent FK "postal code"
-    string code_ppdc_parent FK "delivery utility, knew as PPDC/PDC"
+    string code_ppdc_parent FK "delivery utility, well-known as PPDC/PDC"
     string code_dex_parent FK "postal region"
-    string[] code_adjoining "list of adjoining territories"
+    string[] codes_adjoining "list of adjoining territories"
   }
   REFERENCE {
     int id PK
