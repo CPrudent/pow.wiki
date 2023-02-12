@@ -1,0 +1,1 @@
+the project aims to build as possible a model to store geographics data of countries (as addresses and territories)
