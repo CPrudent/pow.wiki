@@ -1,0 +1,2 @@
+[mermaid](https://mermaid.js.org/syntax/entityRelationshipDiagram.html)\
+[github (diagrams)](https://docs.github.com/fr/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)
