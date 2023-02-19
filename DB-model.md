@@ -4,11 +4,11 @@ title: DB model
 ---
 erDiagram
   ADDRESS ||--o{ TERRITORY : belongsTo
-  ADDRESS }|--o{ REFERENCE : match
+  ADDRESS }|--|| REFERENCE : match
   ADDRESS }o--o{ XY : owns
-  ADDRESS |o--o{ STREET : contains
-  ADDRESS |o--o{ HOUSENUMBER : contains
-  ADDRESS |o--o{ COMPLEMENT : contains
+  ADDRESS |o--|{ STREET : contains
+  ADDRESS |o--|{ HOUSENUMBER : contains
+  ADDRESS |o--|{ COMPLEMENT : contains
   ADDRESS {
     int id PK
     int id_parent FK "internal reference to link with parent"
