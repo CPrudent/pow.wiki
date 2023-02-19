@@ -41,6 +41,7 @@ erDiagram
   }
   TERRITORY {
     int id PK
+    int id_parent
     string country "code ISO-3166, like FR for France"
     string level
     string code
@@ -52,16 +53,6 @@ erDiagram
     geometry geom_native
     geometry geom_world "simplified and transformed as WGS84 (SRID-4326)"
     hstore properties "collection of key/value"
-    string code_district_parent FK
-    string code_district_global_parent FK
-    string code_department_parent FK
-    string code_epci_parent FK "set of districts, well-known as EPCI"
-    string code_region_parent FK
-    string code_subcountry_overseas_parent FK "metropolitan & oversea zones"
-    string code_country_parent FK
-    string code_zipcode_parent FK "postal code"
-    string code_ppdc_parent FK "delivery utility, well-known as PPDC/PDC"
-    string code_dex_parent FK "postal region"
     string[] codes_adjoining "list of adjoining territories"
   }
   REFERENCE {
