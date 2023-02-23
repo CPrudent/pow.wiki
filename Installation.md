@@ -10,7 +10,9 @@ after that, it's time to install packages, build the database, ...\
 log in with $POW_USER, and run:
 * -- packages
 * $POW_DIR_ROOT/bin/admin/install.sh
-* -- build DB
-* $POW_DIR_ROOT/bin/admin/db.objects.d/db.objects.sh
-* -- restore LAPOSTE data (if available)
+* -- restore COUNTRY data (if available), here FR-postal data
 * $POW_DIR_ROOT/bin/admin/fr/restore.sh
+* -- build DB
+* $POW_DIR_ROOT/bin/admin/db.objects.d/db.objects.sh --relocate yes
+
+the option _relocate_ allows to put restored data into POW's country schema (fr for France)
