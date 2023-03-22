@@ -13,6 +13,7 @@ log in with $POW_USER, and run:
 * -- restore COUNTRY data (if available), here FR-postal data
 * $POW_DIR_ROOT/bin/admin/fr/restore.sh
 * -- build DB
-* $POW_DIR_ROOT/bin/admin/db.objects.d/db.objects.sh --relocate yes
+* $POW_DIR_ROOT/bin/admin/db.objects.d/db.objects.sh --relocate yes  --constant yes
 
-the option _relocate_ allows to put restored data into POW's country schema (fr for France)
+the option _relocate_ allows to put restored data into POW's country schema (by example, fr for France)
+the option _constant_ initiates some data (once) from restored data (lists of)
