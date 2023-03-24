@@ -13,6 +13,6 @@ GEOMETRYCOLLECTION(\
 
 ![image](https://user-images.githubusercontent.com/15735397/227531706-fabe5102-380b-41c4-8584-864e8e753ddf.png)
 
-polygon-1 : ABCDA\
-polygon-2 : EFCDE\
-polygon-3 : FGDCF
+polygon/1 : ABCDA\
+polygon/2 : EFCBE\
+polygon/3 : FGDCF
