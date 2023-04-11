@@ -4,6 +4,7 @@ title: DB model
 ---
 erDiagram
   ADDRESS ||--o{ TERRITORY : belongsTo
+  TERRITORY }o--|{ TERRITORY_PARENT : linkedTo
   ADDRESS }|--|| REFERENCE : match
   ADDRESS }o--o{ XY : owns
   ADDRESS |o--|{ STREET : contains
@@ -41,7 +42,6 @@ erDiagram
   }
   TERRITORY {
     int id PK
-    int id_parent
     string country "code ISO-3166, like FR for France"
     string level
     string code
@@ -54,6 +54,10 @@ erDiagram
     geometry geom_world "simplified and transformed as WGS84 (SRID-4326)"
     hstore properties "collection of key/value"
     string[] codes_adjoining "list of adjoining territories"
+  }
+  TERRITORY_PARENT {
+    int id_address PK
+    int id_parent PK
   }
   REFERENCE {
     int id PK
