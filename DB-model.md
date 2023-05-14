@@ -50,10 +50,10 @@ erDiagram
     float altitude_min
     float altitude_max
     float area
+    hstore attributs "collection of key/value"
+    string[] codes_adjoining "list of adjoining territories"
     geometry geom_native
     geometry geom_world "simplified and transformed as WGS84 (SRID-4326)"
-    hstore properties "collection of key/value"
-    string[] codes_adjoining "list of adjoining territories"
   }
   TERRITORY_PARENT {
     int id_address PK
@@ -71,6 +71,11 @@ erDiagram
 * the last one inventories all the cuttings (administrative, postal) of the country, like district, department, zipcode, ...
 
 definition of _address_
+idea is to build data dictionary for each element (street, housenumber, ...), and then link an address to its composed items
+a question is about extension of housenumber : similarly specific dictionary or extension is part of the housenumber ?
 
 definition of _territory_
-
+some remarks:
+* not available still for altitude (no referential data found)
+* native geometry only for 'municipality subsection' level
+* world geometry are then initialized (from native geometry) to others levels
