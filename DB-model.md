@@ -72,9 +72,9 @@ erDiagram
 
 definition of _address_ \
 idea is to build data dictionary for each element (street, housenumber, ...), and then link an address to its composed items
-a question is about extension of housenumber : similarly specific dictionary or extension is part of the housenumber ?
+a question remains about extension of housenumber : similarly specific dictionary or extension is part of the housenumber ?
 
-definition of _territory_
+definition of _territory_ \
 some remarks:
 * not available still for altitude (no referential data found)
 * native geometry only for 'municipality subsection' level
