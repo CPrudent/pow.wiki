@@ -71,11 +71,13 @@ erDiagram
 * the last one inventories all the cuttings (administrative, postal) of the country, like district, department, zipcode, ...
 
 definition of _address_ \
+\
 idea is to build data dictionary for each element (street, housenumber, ...), and then link an address to its composed items
 a question remains about extension of housenumber : similarly specific dictionary or extension is part of the housenumber ? \
 an address can have many XY (so association) as : POSTAL, ENTRANCE, BUILDING, STAIRCASE, UNIT, PARCEL, AREA, ...
 
 definition of _territory_ \
+\
 some remarks:
 * not available still for altitude (no referential data found)
 * native geometry only for 'municipality subsection' level
