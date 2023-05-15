@@ -72,7 +72,7 @@ erDiagram
 
 definition of _address_ \
 \
-idea is to build data dictionary for each element (street, housenumber, ...), and then link an address to its composed items
+idea is to build data dictionary for each element (street, housenumber, ...), and then link an address to its composed items \
 a question remains about extension of housenumber : similarly specific dictionary or extension is part of the housenumber ? \
 an address can have many XY (so association) as : POSTAL, ENTRANCE, BUILDING, STAIRCASE, UNIT, PARCEL, AREA, ... \
 an address can be associated to others references (with REFERENCE association) : postal data (RAN) with CEA ids, BAL data, and others like IRIS, parcels, ...
@@ -81,5 +81,4 @@ definition of _territory_ \
 \
 some remarks:
 * not available still for altitude (no referential data found)
-* native geometry only for 'municipality subsection' level
-* world geometry are then initialized (from native geometry) to others levels
+* native geometries only for 'municipality subsection' level, world geometries are then initialized (from native geometry) to others levels
