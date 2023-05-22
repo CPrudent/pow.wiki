@@ -77,7 +77,7 @@ definition of _address_ \
 \
 idea is to build data dictionary for each element (street, housenumber, ...), and then link an address to its composed items \
 a question remains about extension of housenumber : similarly specific dictionary or extension is part of the housenumber ? \
-an address can have many XY (so association) as : POSTAL, ENTRANCE, BUILDING, STAIRCASE, UNIT, PARCEL, AREA, ... \
+an address can have many XY (so association) as INSPIRE style: POSTAL, ENTRANCE, BUILDING, STAIRCASE, UNIT, PARCEL, AREA, ... and others issued from LAPOSTE/IGN a priori not referenced, like MUNICIPALITY_CENTER, TOWN_HALL, STREET_CENTER ... \
 an address can be associated to others references (with REFERENCE association) : postal data (RAN) with CEA ids, BAL data, and others like IRIS, parcels, ...
 
 definition of _territory_ \
