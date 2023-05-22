@@ -3,9 +3,9 @@
 title: DB model
 ---
 erDiagram
-  ADDRESS ||--o{ TERRITORY : belongsTo
-  TERRITORY }o--|{ TERRITORY_PARENT : linkedTo
-  ADDRESS }|--|| REFERENCE : match
+  ADDRESS ||--o{ TERRITORY : belongs_to
+  TERRITORY }o--|{ TERRITORY_PARENT : linked_to
+  ADDRESS }|--|| REFERENCE : matches
   ADDRESS }o--o{ XY : owns
   ADDRESS |o--|{ STREET : contains
   ADDRESS |o--|{ HOUSENUMBER : contains
