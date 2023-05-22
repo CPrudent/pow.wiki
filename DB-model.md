@@ -27,16 +27,19 @@ erDiagram
   }
   STREET {
     int id PK
+    string country
     string name
     string name_normalized
   }
   HOUSENUMBER {
     int id PK
+    string country
     int number
     string extension
   }
   COMPLEMENT {
     int id PK
+    string country
     string name
     string name_normalized
   }
