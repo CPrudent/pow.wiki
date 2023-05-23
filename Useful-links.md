@@ -1,2 +1,3 @@
-[mermaid](https://mermaid.js.org/syntax/entityRelationshipDiagram.html)\
-[github (diagrams)](https://docs.github.com/fr/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)
+- [mermaid](https://mermaid.js.org/syntax/entityRelationshipDiagram.html)
+- [github (diagrams)](https://docs.github.com/fr/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)
+- [markdown helps](https://github.com/fefong/markdown_readme/tree/master)
