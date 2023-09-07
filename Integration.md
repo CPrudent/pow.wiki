@@ -1,8 +1,9 @@
 # FR-territory
 
 prerequisites:
-* IGN territories
-* INSEE municipalities (and districts)
+* IGN territories (municipality, department, region, ...)
+* INSEE territories (municipality, department, region, ...)
+* BANATIC territories (EPCI)
 * LAPOSTE address areas (w/ sets of relation between INSEE municipality, postal zipcode and possible old INSEE municipality)
 
 NOTE:
