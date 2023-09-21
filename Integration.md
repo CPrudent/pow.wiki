@@ -6,6 +6,7 @@ it has to be done if one of these prerequisites is more recent and raise an erro
 # FR-TERRITORY-LAPOSTE
 
 * LAPOSTE
+  * addresses (to determine best organization, w/ bigger linked addresses)
   * delivery addresses (connection of address w/ organization)
   * organization (hierarchy of postal sites)
 
@@ -13,7 +14,8 @@ IO history
 ```json
 {
   "laposte" : {
-    "delivery_address" : "io_ID"
+    "address" : "io_ID"
+    , "delivery_address" : "io_ID"
     , "organization" : "io_ID"
   }
 }
