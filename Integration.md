@@ -46,8 +46,8 @@ IO history
 ```json
 {
   "insee" : {
-    "event" : "io_ID"
-    , "territory" : "io_ID"
+    "territory" : "io_ID"
+    , "event" : "io_ID"
   }
   , "ign" : {
     "territory" : "io_ID"
@@ -56,15 +56,17 @@ IO history
     "territory" : "io_ID"
   }
   , "laposte" : {
-    "address" : "io_ID"
+    "territory" : "io_ID"
     , "delivery_point" : "io_ID"
-    , "territory" : "io_ID"
   }
 }
 ```
 
 integration has to be done if
+* more recent INSEE territories and exists difference w/ actual public territory 
+* more recent IGN territories and exists difference w/ actual public territory
+* more recent BANATIC territories and exists difference w/ actual public territory
+* more recent LAPOSTE territories and exists difference w/ actual public territory
 * more recent INSEE municipality events
   * LAPOSTE : apply changes to address areas
-  * else : raise a warning to prevent
-* more recent INSEE territories
+  * else raise a warning to prevent
