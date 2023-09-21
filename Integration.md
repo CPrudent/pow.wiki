@@ -1,5 +1,5 @@
-each integration has to memorize all steps of prerequisites, notably the last date of running
-it has to be done if one of these prerequisites is more recent
+each integration has to memorize all steps of prerequisites, notably the last date of running \
+it has to be done if one of these prerequisites is more recent and raise an error if one is missing
 
 ***
 
@@ -32,7 +32,7 @@ prerequisites:
 * BANATIC territories (EPCI)
   * territories (municipality)
 * LAPOSTE
-  * address areas (w/ sets of relation between INSEE municipality, postal zipcode and possible old INSEE municipality)
+  * addresses, notably areas (w/ sets of relation between INSEE municipality, postal zipcode and possible old INSEE municipality)
   * delivery points (used to build geometry of address area & zipcode)
   * territories ([FR-TERRITORY-LAPOSTE](#FR-TERRITORY-LAPOSTE))
 
