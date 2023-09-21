@@ -1,11 +1,68 @@
-# FR-territory
+each integration has to memorize all steps of prerequisites, notably the last date of running
+it has to be done if one of these prerequisites is more recent
+
+***
+
+# FR-TERRITORY-LAPOSTE
+
+* LAPOSTE
+  * delivery addresses (connection of address w/ organization)
+  * organization (hierarchy of postal sites)
+
+IO history
+```json
+{
+  "laposte" : {
+    "delivery_address" : "io_ID"
+    , "organization" : "io_ID"
+  }
+}
+```
+
+***
+
+# FR-TERRITORY
 
 prerequisites:
-* IGN territories (municipality, department, region, ...)
-* INSEE territories (municipality, department, region, ...)
+* INSEE
+  * municipality events
+  * territories (municipality, department, region, ...)
+* IGN
+  * territories (municipality, department, region, ...)
 * BANATIC territories (EPCI)
-* LAPOSTE address areas (w/ sets of relation between INSEE municipality, postal zipcode and possible old INSEE municipality)
+  * territories (municipality)
+* LAPOSTE
+  * address areas (w/ sets of relation between INSEE municipality, postal zipcode and possible old INSEE municipality)
+  * delivery points (used to build geometry of address area & zipcode)
+  * territories ([FR-TERRITORY-LAPOSTE](#FR-TERRITORY-LAPOSTE))
 
 NOTE:
 all these data have to be updated, according to more recent municipality events (annual data from INSEE)
 specially if data are not periodically refreshed, which is the case of LAPOSTE addresses : each beginning of year, we have to apply new municipality events
+
+IO history
+```json
+{
+  "insee" : {
+    "event" : "io_ID"
+    , "territory" : "io_ID"
+  }
+  , "ign" : {
+    "territory" : "io_ID"
+  }
+  , "banatic" : {
+    "territory" : "io_ID"
+  }
+  , "laposte" : {
+    "address" : "io_ID"
+    , "delivery_point" : "io_ID"
+    , "territory" : "io_ID"
+  }
+}
+```
+
+integration has to be done if
+* more recent INSEE municipality events
+  * LAPOSTE : apply changes to address areas
+  * else : raise a warning to prevent
+* more recent INSEE territories
