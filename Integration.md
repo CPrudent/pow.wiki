@@ -1,5 +1,6 @@
 each integration has to memorize all steps of prerequisites, notably the last date of running \
-it has to be done if one of these prerequisites is more recent and raise an error if one is missing
+it has to be done if one of these prerequisites is more recent and exists difference (between new prerequisite and previous integration) \
+raise an error if one is missing
 
 ***
 
@@ -7,7 +8,7 @@ it has to be done if one of these prerequisites is more recent and raise an erro
 
 * LAPOSTE
   * addresses (to determine best organization, w/ bigger linked addresses)
-  * delivery addresses (connection of address w/ organization)
+  * delivery organization (connection of address w/ organization)
   * organization (hierarchy of postal sites)
 
 IO history
@@ -15,7 +16,7 @@ IO history
 {
   "laposte" : {
     "address" : "io_ID"
-    , "delivery_address" : "io_ID"
+    , "delivery_organization" : "io_ID"
     , "organization" : "io_ID"
   }
 }
