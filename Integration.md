@@ -48,7 +48,7 @@ IO history
 {
   "insee" : {
     "territory" : "io_ID"
-    , "event" : "io_ID"
+    , "municipality_event" : "io_ID"
   }
   , "ign" : {
     "territory" : "io_ID"
