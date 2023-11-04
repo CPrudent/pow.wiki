@@ -13,7 +13,7 @@ raise an error if one is missing
 * FR-ADDRESS-LAPOSTE-LINK
   * address is composed w/ area, street and optionnaly housenumber and complement.
 * FR-ADDRESS-LAPOSTE-AREA
-  * area is a combined part of zipcode and municipality (or even old municipality, following events for municipality). This one can have more than one zipcode, likewise more than one area.
+  * area is a combined part of zipcode and municipality (or even old municipality, following events for municipality). A municipality can have more than one zipcode, likewise more than one area.
 * FR-ADDRESS-LAPOSTE-STREET
   * street of municipality.
 * FR-ADDRESS-LAPOSTE-HOUSENUMBER
