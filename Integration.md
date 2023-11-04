@@ -41,11 +41,11 @@ raise an error if one is missing
 # FR-TERRITORY-LAPOSTE-SUPRA
 
 * FR-TERRITORY-LAPOSTE-AREA
-  * addresses (to determine best organization, w/ bigger number of linked addresses)
+  * addresses (to determine best organization, w/ bigger number grouped by zipcode)
 * FR-ADDRESS-LAPOSTE-DELIVERY-ORGANIZATION
-  * delivery organization (connection of address w/ organization)
+  * delivery organization (connection of address w/ organization, namely which PDC (or PPDC) serve it)
 * FR-TERRITORY-LAPOSTE-ORGANIZATION
-  * organization (hierarchy of postal sites)
+  * organization (hierarchy of postal sites, as BP, PDC, PPDC, REX) w/ ROC/REGATE ids
 
 ***
 
