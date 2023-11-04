@@ -11,11 +11,17 @@ raise an error if one is missing
 # FR-ADDRESS-LAPOSTE
 
 * FR-ADDRESS-LAPOSTE-LINK
+  * an address is composed w/ area, street and optionnaly housenumber and complement.
 * FR-ADDRESS-LAPOSTE-AREA
+  * area determine a combined part of zipcode and municipality. This one can have more than one zipcode, likewise more than one area.
 * FR-ADDRESS-LAPOSTE-STREET
+  * street of municipality.
 * FR-ADDRESS-LAPOSTE-HOUSENUMBER
+  * housenumber of street.
 * FR-ADDRESS-LAPOSTE-COMPLEMENT
+  * complement can be associate to a street or a housenumber.
 * FR-ADDRESS-LAPOSTE-XY
+  * localization (XY) of an address (street or housenumber).
 
 ***
 
@@ -35,17 +41,20 @@ raise an error if one is missing
 # FR-TERRITORY-LAPOSTE-AREA
 
 * FR-TERRITORY-LAPOSTE-AREA-ADD-OR-DEL
+  * area changes as creation or deletion
 * FR-TERRITORY-LAPOSTE-AREA-UPDATE
+  * area changes as modification
 * FR-MUNICIPALITY-EVENT-INSEE
+  * change events for municipality (supplied by INSEE)
 
 # FR-TERRITORY-LAPOSTE-SUPRA
 
 * FR-TERRITORY-LAPOSTE-AREA
-  * addresses (to determine best organization, w/ bigger number grouped by zipcode)
+  * area addresses (to determine best organization, w/ bigger number grouped by zipcode)
 * FR-ADDRESS-LAPOSTE-DELIVERY-ORGANIZATION
-  * delivery organization (connection of address w/ organization, namely which PDC (or PPDC) serve it)
+  * delivery organization (relation of address w/ organization, namely which PDC (or PPDC) serve it)
 * FR-TERRITORY-LAPOSTE-ORGANIZATION
-  * organization (hierarchy of postal sites, as BP, PDC, PPDC, REX) w/ ROC/REGATE ids
+  * organization (hierarchy of postal sites, as BP, PDC, PPDC, REX)
 
 ***
 
