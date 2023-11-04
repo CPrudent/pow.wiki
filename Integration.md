@@ -35,6 +35,8 @@ raise an error if one is missing
 
 * FR-TERRITORY-LAPOSTE-AREA
 * FR-TERRITORY-LAPOSTE-SUPRA
+* FR-TERRITORY-IGN-GEOMETRY
+  * change of geometry (municipality) involve need to recalculate geometry of area.
 
 ***
 
