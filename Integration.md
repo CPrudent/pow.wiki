@@ -3,7 +3,7 @@ it has to be done if one of these prerequisites is more recent and exists differ
 raise an error if one is missing
 
 ```json
-{ "EACH-PREREQUIRE" : ID, ... }
+{ "EACH-PREREQUISITE-1" : "ID-1", "EACH-PREREQUISITE-2" : "ID-2", ,"EACH-PREREQUISITE-n" : "ID-n" }
 ```
 
 ***
