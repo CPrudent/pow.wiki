@@ -28,9 +28,11 @@ erDiagram
   STREET {
     int id PK
     string name
+    string descriptors "category for each word, as : typeof street, title, article, firstname, name, ..."
+    int[] as_words "array of length of each word"
     string name_normalized
-    string typeof
-    string descriptors "category for each word, as : typeof street, article, firstname, name, ..."
+    string descriptors_normalized
+    int[] as_words_normalized
   }
   HOUSENUMBER {
     int id PK
