@@ -1,11 +1,16 @@
 # what's matching an address ? given an input address, search for this in referential that matches the best !
 
+moreover, we can identify two main methods to do that, as:
+* **textual matching**
+* **positional matching**
+
+## textual matching
 this matching process is strongly attached to the country of the address, due to composed elements with theirs reserved parts
 
 for an french address (FR), this can be composed by six rows, as:
 1. people (gender, firstname, lastname) or company
 2. building complement as (stairs, apartment, ...)
-3. complement of address as (residence, house subdivision, building, ...)
+3. address complement as (residence, house subdivision, building, ...)
 4. name of street, with optional housenumber
 5. neighborhood, locality, old municipality
 6. postcode and municipality
